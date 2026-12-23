@@ -1,0 +1,18 @@
+brain 0: pumps frozen 564.154
+brain 0: shop frozen 8.124 0.076
+brain 0: shop on the job, shop 0 -12.276 0.984
+brain 0: shop on the job, shop 1 -12.7 0.986
+brain 0: shop on the job, shop 2 -12.701 0.98
+brain 0: shop frozen again after that -13.182 0.975
+brain 1: pumps frozen 574.943
+brain 1: shop frozen -9.56 0.802
+brain 1: shop on the job, shop 0 -12.221 0.968
+brain 1: shop on the job, shop 1 -12.501 0.977
+brain 1: shop on the job, shop 2 -12.65 0.992
+brain 1: shop frozen again after that -13.472 0.983
+brain 2: pumps frozen 572.973
+brain 2: shop frozen -13.195 0.96
+brain 2: shop on the job, shop 0 -12.238 0.974
+brain 2: shop on the job, shop 1 -12.799 0.984
+brain 2: shop on the job, shop 2 -12.715 0.987
+brain 2: shop frozen again after that -13.711 0.993

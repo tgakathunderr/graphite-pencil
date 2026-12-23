@@ -1,0 +1,12 @@
+{"job": "machine", "who": "lines", "seed": 0, "budget": 2000, "cost": 149.2826738744289, "usual": 158.56256122313545, "seconds": 10}
+{"job": "machine", "who": "lines", "seed": 1, "budget": 2000, "cost": 155.7504781808172, "usual": 158.56256122313545, "seconds": 10}
+{"job": "machine", "who": "lines", "seed": 2, "budget": 2000, "cost": 147.6203048206774, "usual": 158.56256122313545, "seconds": 13}
+{"job": "machine", "who": "lines", "seed": 3, "budget": 2000, "cost": 153.12909428546732, "usual": 158.56256122313545, "seconds": 16}
+{"job": "machine", "who": "lines", "seed": 0, "budget": 24000, "cost": 146.84883196953837, "usual": 158.56256122313545, "seconds": 10}
+{"job": "machine", "who": "lines", "seed": 1, "budget": 24000, "cost": 150.56583378662208, "usual": 158.56256122313545, "seconds": 10}
+{"job": "machine", "who": "lines", "seed": 2, "budget": 24000, "cost": 154.53600481047587, "usual": 158.56256122313545, "seconds": 13}
+{"job": "machine", "who": "lines", "seed": 3, "budget": 24000, "cost": 145.75996232557293, "usual": 158.56256122313545, "seconds": 19}
+{"job": "machine", "who": "lines", "seed": 0, "budget": 8000, "cost": 154.53996995687123, "usual": 158.56256122313545, "seconds": 10}
+{"job": "machine", "who": "lines", "seed": 1, "budget": 8000, "cost": 153.05140581700402, "usual": 158.56256122313545, "seconds": 10}
+{"job": "machine", "who": "lines", "seed": 2, "budget": 8000, "cost": 147.93145128628123, "usual": 158.56256122313545, "seconds": 13}
+{"job": "machine", "who": "lines", "seed": 3, "budget": 8000, "cost": 154.0791195626934, "usual": 158.56256122313545, "seconds": 17}

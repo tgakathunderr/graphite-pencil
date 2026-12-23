@@ -1,0 +1,12 @@
+{
+ "name": "8 presets, held 4 h, small memory",
+ "presets": 8,
+ "hold": 16,
+ "plants": 96,
+ "shops": 48,
+ "shop_days": 730,
+ "days": 366,
+ "exam_days": 1825,
+ "tests": 99,
+ "size": "small"
+}

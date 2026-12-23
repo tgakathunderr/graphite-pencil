@@ -1,0 +1,17 @@
+one water [12.5   8.25 50.  ] [[0.002, 4.125], [0.003, 4.115], [0.004, 4.104], [0.005, 4.094], [0.006, 4.083], [0.007, 4.073], [0.008, 4.063], [0.01, 4.044], [0.022, 3.928], [0.035, 3.826], [0.08, 3.538], [0.122, 3.343], [0.429, 2.719], [1.5, 2.29]]
+target 0.5 charge 0.05 [0.504 0.478 0.471 0.467] room 2%, no-brain above perfect 0.9%
+target 0.5 charge 0.3 [2.33  2.257 2.218 2.214] room 2%, no-brain above perfect 0.2%
+target 0.5 charge 1 [6.667 6.466 6.406 6.398] room 1%, no-brain above perfect 0.1%
+target 0.5 charge 3 [18.001 17.879 17.876 17.861] room 0%, no-brain above perfect 0.1%
+target 1 charge 0.05 [0.481 0.455 0.449 0.444] room 2%, no-brain above perfect 1.0%
+target 1 charge 0.3 [2.202 2.12  2.081 2.076] room 2%, no-brain above perfect 0.2%
+target 1 charge 1 [6.257 6.021 5.959 5.947] room 1%, no-brain above perfect 0.2%
+target 1 charge 3 [16.772 16.597 16.58  16.553] room 0%, no-brain above perfect 0.2%
+target 2 charge 0.05 [0.444 0.415 0.409 0.404] room 3%, no-brain above perfect 1.1%
+target 2 charge 0.3 [1.998 1.889 1.847 1.841] room 3%, no-brain above perfect 0.3%
+target 2 charge 1 [5.614 5.279 5.228 5.212] room 1%, no-brain above perfect 0.3%
+target 2 charge 3 [14.843 14.528 14.514 14.465] room 0%, no-brain above perfect 0.3%
+target 5 charge 0.05 [0.356 0.325 0.318 0.313] room 4%, no-brain above perfect 1.3%
+target 5 charge 0.3 [1.5   1.394 1.331 1.316] room 6%, no-brain above perfect 1.2%
+target 5 charge 1 [4.036 3.616 3.59  3.531] room 2%, no-brain above perfect 1.7%
+target 5 charge 3 [10.108  9.787  9.71   9.611] room 2%, no-brain above perfect 1.0%

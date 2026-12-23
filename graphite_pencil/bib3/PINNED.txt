@@ -1,0 +1,4 @@
+BIB-3, UnikAI Lab, Apache-2.0. Copied from branch rust-core at commit
+d9a39ed9f69a25ed6754399e6707e5631961edfd. Only the import lines were changed, so that
+it lives inside this package. The Rust twin (rust/ and graphite_pencil/bib3_rs) was copied
+from the same folder on 2026-12-22, where it was not yet committed.

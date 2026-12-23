@@ -1,0 +1,4 @@
+nudge savings, mean of the best 122.6 best nudge [ 424 2231 1382 9559 9068  826  303  207]
+the rule                                   158.9
+no-brain: trees on savings, 24,000         146.9
+sees the hidden state                      145.8

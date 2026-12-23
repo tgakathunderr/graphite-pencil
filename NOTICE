@@ -1,0 +1,24 @@
+Graphite Pencil
+Copyright 2026 UnikAI Lab
+
+This product includes BIB-3, developed at UnikAI Lab (https://www.unikai.in), under the
+Apache License 2.0.
+
+The library ships no data. The weights in graphite-pencil.npz are offered under CC BY-SA 4.0
+and were made with:
+
+- Pump Scheduling testbed, Donancio et al., arXiv 2210.11111,
+  https://gitlab.com/hdonancio/pumpscheduling, CC BY-SA 4.0. Changed: its data was thinned and
+  replayed in our own simulator.
+- gym-invmgmt, the restocking simulator, https://pypi.org/project/gym-invmgmt.
+- Industrial Benchmark, Hein et al. 2017, arXiv 1709.09480, Copyright Siemens AG,
+  https://github.com/siemens/industrialbenchmark, Apache-2.0 and MIT.
+  graphite_pencil/jobs/machine.py is a numpy rewrite of its simulator.
+
+Version 0.1, which is not shipped, also used:
+
+- Gas Sensor Array Drift, Vergara et al. 2012, UCI data set 224, doi 10.24432/C5RP6W. Its
+  page is labelled CC BY 4.0 and also says "Commercial purposes are fully excluded".
+  Weights that hold the gas job should be treated as for research only until its authors
+  say otherwise. `scripts/train.py --jobs pumps shop` makes a brain without it.
+- MetroPT-3, Davari et al. 2021, UCI data set 791, CC BY 4.0.

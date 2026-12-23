@@ -1,0 +1,5 @@
+333 waters 14 doses 0.002 to 1.5
+fixed                                6.257
+simple rule                          6.021
+no-brain: nearest waters             5.959
+perfect                              5.947

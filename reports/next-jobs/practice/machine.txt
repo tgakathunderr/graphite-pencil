@@ -1,0 +1,6 @@
+fixed [42. 42. 51.  0.  0.  0.] rule [ 42.  62.  51.   0. -70.  40.] line [ 38.  69.  52. -15. -52.  40.]
+fixed                                175.6  ±6.2
+simple rule                          162.4  ±8.8
+no-brain: line in the load           158.8  ±8.3
+no-brain: trees, 200,000 steps       171.9  ±9.4
+perfect                              145.2  ±9.3

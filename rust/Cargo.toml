@@ -1,0 +1,21 @@
+[package]
+name = "bib3_rs"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "BIB-3's brain, rewritten in Rust and callable from Python"
+
+[lib]
+name = "bib3_rs"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pyo3 = { version = "0.23", features = ["abi3-py39"] }
+numpy = "0.23"
+ndarray = "0.16"
+matrixmultiply = "0.3"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

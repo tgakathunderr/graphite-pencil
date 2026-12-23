@@ -1,0 +1,7 @@
+fixed 1.2 | plain, promotion, holiday [1.05 1.4  1.2 ]
+fixed                                59.27
+simple rule                          59.69
+no-brain: straight lines             55.54
+no-brain: trees, amount              49.26
+no-brain: trees, cost of each        51.17
+perfect (knows the sales)            19.43

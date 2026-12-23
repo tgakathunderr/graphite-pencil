@@ -1,0 +1,22 @@
+# One shop, one item, one supplier, in gym-invmgmt's own format.
+name: "Corner shop"
+nodes:
+  - id: 0          # customers
+  - id: 1          # the shop
+    I0: 100        # stock on the first day
+    h: 0.05        # keeping one unit for one day
+  - id: 2          # the supplier, who never runs out
+edges:
+  - from: 1
+    to: 0
+    p: 2.0         # price
+    b: 0.5         # lost goodwill for each customer turned away
+    demand_dist: poisson
+    dist_param:
+      mu: 20
+  - from: 2
+    to: 1
+    L: 4           # days from order to delivery
+    p: 1.0         # what the shop pays
+    g: 0.0
+    K: 15.0        # one delivery, however large

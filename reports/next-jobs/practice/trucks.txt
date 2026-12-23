@@ -1,0 +1,6 @@
+fixed                                 49566
+simple rule: age                      42311
+simple rule: best counter             42254
+no-brain: straight lines              36516
+no-brain: trees                       38186
+perfect                                   0

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graphite-pencil"
+description = "One small brain for the boring jobs. It ships trained and keeps learning at work, without backprop."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "UnikAI Lab" }]
+dynamic = ["version"]
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+shop = ["gym-invmgmt==0.2.1"]
+air = ["bsm2-python==0.0.16"]
+bench = ["gym-invmgmt==0.2.1", "bsm2-python==0.0.16", "river==0.27.0", "torch", "pandas"]
+test = ["pytest", "pytest-cov"]
+
+[project.scripts]
+graphite-pencil = "graphite_pencil.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "graphite_pencil._version.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["graphite_pencil*"]
+
+[tool.setuptools.package-data]
+graphite_pencil = ["jobs/*.yaml", "bib3/PINNED.txt", "bib3_rs/*.pyd", "bib3_rs/*.so"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.coverage.run]
+source = ["graphite_pencil"]
+omit = ["graphite_pencil/bib3/*", "graphite_pencil/bib3_rs/*"]
