@@ -52,14 +52,16 @@ def test_a_woken_pencil_decides_as_it_would_have(tmp_path, engine):
             assert pencil.job(name).act(x, learn=False) == woken.job(name).act(x, learn=False)
 
 
-def test_the_jobs_share_one_core():
-    pencil = practised("rust")
+@pytest.mark.parametrize("engine", ENGINES)
+def test_the_jobs_share_one_core(engine):
+    pencil = practised(engine)
     pump, shop = (_state(pencil.job(name).body) for name in JOBS)
     assert np.array_equal(pump["/actor/core/weights/0"], shop["/actor/core/weights/0"])
 
 
-def test_a_woken_pencil_takes_on_a_new_job(tmp_path):
-    practised("rust").save(tmp_path / "p.npz")
+@pytest.mark.parametrize("engine", ENGINES)
+def test_a_woken_pencil_takes_on_a_new_job(tmp_path, engine):
+    practised(engine).save(tmp_path / "p.npz")
     pencil = Pencil.load(tmp_path / "p.npz")
     assert pencil.job("fan", readings=2, settings=4).act([0.0, 1.0]) in range(4)
     pencil.save(tmp_path / "p.npz")
